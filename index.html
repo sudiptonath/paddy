@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.12/dist/full.min.css" rel="stylesheet" type="text/css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: '#da373d',
+            'btn-color': '#0E7A81',
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://kit.fontawesome.com/3235389376.js" crossorigin="anonymous"></script>
+</head>
+</head>
+<body>
+    <header>
+      <nav class="w-11/12 mx-auto flex justify-between py-4 items-center">
+        <div class="flex items-center gap-2">
+            <img class="w-5/12 h-[20px]" src="./images/logo.webp" alt="">
+            <h3 class="font-bold text-xl">Peddy</h3>
+        </div>
+        <div class="flex gap-5 text-gray-500">
+            <p>Home</p>
+            <p>Shop</p>
+            <p>Contact</p>
+        </div>
+        <div><img class="w-6/12" src="https://img.icons8.com/ios/80/user-male-circle.png" alt=""></div>
+        </nav>
+        <!-- banner section -->
+        <section class="w-11/12 mx-auto text-center space-y-5 mb-10">
+          <h5 class="text-gray-500 font-semibold text-xl">Bringing Families Together ❤️‍🔥 </h5>
+          <h1 class="font-semibold text-4xl md:text-6xl  mx-auto">Your Path to Adoption <br> Starts Here</h1>
+          <p>Adopting a pet brings unconditional love and companionship while giving an animal a second chance at a happy life.<br> It promotes kindness, responsibility, and emotional fulfillment.</p>
+          <button class="btn bg-btn-color text-white border-none">View More</button>
+          <div class="flex justify-center"><img src="./images/pet.webp" alt=""></div>
+         </section>
+    </header>
+    <!-- main section -->
+    <main >
+
+      <div class="w-11/12 mx-auto text-center mb-3 space-y-5 ">
+        <h2 class="text-5xl font-semibold">Adopt  Your  Best Friend</h2>
+        <p>Adopting a pet brings unconditional love and companionship while giving an animal a second chance at a happy life. It promotes kindness, responsibility, and emotional fulfillment.</p>
+        <nav id="categories" class="py-4  space-x-4 grid grid-cols-2 md:grid-cols-4 gap-5 justify-around items-center rounded-xl mb-3"></nav>
+        
+      </div>
+      <!-- sort section  -->
+       <div class="w-11/12 mx-auto flex justify-between ">
+    <h3 class="text-2xl font-semibold mb-14">Best Deal For you</h3>
+    <button class="btn text-xl px-10 bg-btn-color text-white" id="sort-btn">Sort by Price</button>
+       </div>
+       <!-- end -->
+      <div id="spinner" class="w-11/12 mx-auto text-center my-5 hidden">
+        <span class="loading loading-bars loading-lg"></span>
+      </div>
+     <section class="flex gap-5 w-11/12 mx-auto " id="main">
+        <!-- video section  -->
+        <div  id="pets" class="w-9/12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 item gap-4 "></div>
+        <div class="w-3/12 border border-gray-300 p-2 rounded-xl shadow-2xl">
+          <div  id="image-container" class=" h-10 z-10 grid grid-cols-1 lg:grid-cols-2 gap-1 rounded-lg  p-1   "></div>
+        </div>
+        </div>
+     </section>
+    <!-- modal-container -->
+     <!-- modal -1 -->
+     <dialog id="my_modal_1" class="modal">
+      </dialog>
+      <!-- modal -2  -->
+     
+    
+     
+    </main>
+    <!-- footer section  -->
+    <footer class="bg-black mt-10 ">
+    <section class= "w-11/12 mx-auto text-white footer p-10 space-x-5 text-center  md:flex md:justify-between">
+         <!-- first -->
+          <div class="">
+            <div class="flex items-center gap-2 mb-3">
+              <img class="w-5/12 h-[20px]" src="./images/logo.webp" alt="">
+              <h3 class="font-bold text-xl">Peddy</h3>
+          </div>
+    <p class="text-xs">Location: av. Washington 165, NY CA 54003</p>
+    <p class="text-xs">Phone: +31 85 964 47 25</p>
+    <p class="text-xs">Email: info@yourdomain.com</p>
+    <p class="text-xs">Openings hours: 9.00 AM - 5.00 PM</p>
+    <div class="flex gap-5 items-center">
+      <img class="w-8 object-cover" src="https://img.icons8.com/?size=48&id=uLWV5A9vXIPu&format=png" alt="">
+      <img class="w-8 object-cover " src="https://img.icons8.com/?size=48&id=cMRBi0rI3iwb&format=png" alt="">
+      <img class="w-8 object-cover" src="https://img.icons8.com/?size=48&id=19318&format=png" alt="">
+      <img class="w-8 object-cover" src="https://img.icons8.com/?size=48&id=32323&format=png" alt="">
+    </div>
+          </div>
+          <!-- second -->
+           <div class="items-center">
+            <h3 class="text-lg font-semibold mb-3">Useful Links</h3>
+            <p class="text-xs text-gray-400">Home</p>
+            <p class="text-xs text-gray-400">About Us</p>
+            <p class="text-xs text-gray-400">Animals</p>
+            <p class="text-xs text-gray-400">Foundation</p>
+            <p class="text-xs text-gray-400">Contact</p>
+           </div>
+           <!-- third -->
+            <div>
+              <h3 class=" text-lg font-semibold mb-3">Drop a Message</h3>
+              <input class=" bg-gray-700 rounded-lg p-3" type="email" name="" id="" placeholder="Enter your email">
+              <input class="bg-btn-color w-[180px] py-2 rounded-lg" type="button" value="Subscribe">
+            </div>
+      </section>
+     </footer>
+     <!-- script -->
+      <script src="js/index.js"></script>
+</body>
+</html>
